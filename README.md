@@ -1,5 +1,5 @@
 # InvestoXpert Homepage
-
+**Live demo:** https://investoxpert-home-ten.vercel.app/
 Responsive homepage built from the InvestoXpert Figma design using **Next.js (App Router)**, **TypeScript** and **Tailwind CSS**.
 
 ## Setup
