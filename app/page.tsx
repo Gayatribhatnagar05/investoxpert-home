@@ -7,6 +7,14 @@ import MarketInsights from "@/components/MarketInsights";
 import Awards from "@/components/Awards";
 import ConsultationBanner from "@/components/ConsultationBanner";
 import WhyInvestoXpert from "@/components/WhyInvestoXpert";
+import Presence from "@/components/Presence";
+import Testimonials from "@/components/Testimonials";
+import PastEvents from "@/components/PastEvents";
+import Journey from "@/components/Journey";
+import Values from "@/components/Values";
+import CtaBanner from "@/components/CtaBanner";
+import Faq from "@/components/Faq";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
@@ -20,6 +28,14 @@ export default function Home() {
       <Awards />
       <ConsultationBanner />
       <WhyInvestoXpert />
+      <Presence />
+      <Testimonials />
+      <PastEvents />
+      <Journey />
+      <Values />
+      <CtaBanner />
+      <Faq />
+      <Footer />
     </main>
   );
 }
